@@ -1,23 +1,3 @@
-/*
- * WearElse - 75% Progress Demonstration Build
- * ------------------------------------------------------------
- * Implemented for this progress demonstration:
- *   [x] Main menu and wardrobe navigation
- *   [x] Add, view, remove, and clear actual wardrobe items
- *   [x] Generate 15 sample items in the random wardrobe
- *   [x] Filter outfits by category, occasion, and color scheme
- *   [x] Randomly select one valid outfit combination
- *   [x] Handle cases where no valid combination is found
- *
- * Remaining work / known limitations:
- *   [ ] Save wardrobe data permanently (currently runtime-only arrays)
- *   [ ] Improve input validation and interface presentation
- *   [ ] Expand and refine the predefined color/style compatibility rules
- *
- * This is a progress prototype, not a claim that the final system is complete.
- * Compile: gcc -std=c99 -Wall -Wextra -pedantic WearElse_75_Percent_Prototype.c -o WearElse
- */
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
